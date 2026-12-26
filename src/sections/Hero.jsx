@@ -61,7 +61,7 @@ const Hero = () => {
   View Work
 </Button>
 
-            <Button href="#Contact" variant="secondary">
+            <Button href="#contact" variant="secondary">
   Let's Talk
 </Button>
           </div>

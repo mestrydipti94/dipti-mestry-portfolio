@@ -44,8 +44,7 @@ const ProjectDetails = () => {
   }
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#050505] px-5 py-8 text-white sm:px-[7%] sm:py-12">
-
+<main className="min-h-screen bg-[#050505] px-5 py-8 text-white sm:px-[7%] sm:py-12">
       <div className="mx-auto max-w-300">
 
         <div className="mb-12 flex items-center justify-between">

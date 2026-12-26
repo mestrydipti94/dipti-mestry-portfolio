@@ -6,7 +6,6 @@ import Projects from "../sections/Projects";
 import Skills from "../sections/Skills";
 import Contact from "../sections/Contact";
 import Footer from "../components/Footer";
-import ScrollToTop from "../components/ScrollToTop";
 
 
 const Home = () => {
@@ -20,8 +19,6 @@ const Home = () => {
       <Skills />
       <Contact />
       <Footer />
-            <ScrollToTop />
-
     </>
   )
 }
