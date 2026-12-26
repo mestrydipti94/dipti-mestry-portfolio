@@ -1,0 +1,43 @@
+
+@import "tailwindcss";
+
+@theme {
+    --color-accent: #e5a21a;
+    --color-gold: #ffbf00;
+    --color-dark: #080808;
+    --color-project: #281703;
+        --font-body: "Playfair Display", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    margin: 0;
+    background: #080808;
+    color: #f5f5f5;
+    font-family: var(--font-body);
+}
+
+::selection {
+    background: #e5a21a;
+    color: #080808;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
